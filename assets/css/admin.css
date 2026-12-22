@@ -1,0 +1,39 @@
+/* Mzyan for WooCommerce: order box, orders list and settings screen. */
+
+.mzyan-wc-box p {
+	margin: 0 0 8px;
+}
+
+.mzyan-wc-state {
+	font-weight: 600;
+}
+
+.mzyan-wc-documents {
+	margin: 0 0 8px;
+}
+
+.mzyan-wc-documents li {
+	margin: 0 0 4px;
+}
+
+.mzyan-wc-error,
+.mzyan-wc-warning {
+	color: #b32d2e;
+}
+
+.mzyan-wc-note {
+	color: #50575e;
+}
+
+.mzyan-wc-cell-alert {
+	color: #b32d2e;
+	font-weight: 600;
+}
+
+.mzyan-wc-connection p {
+	margin: 0 0 6px;
+}
+
+.mzyan-wc-gateways td {
+	padding: 4px 12px 4px 0;
+}
